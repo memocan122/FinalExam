@@ -1,0 +1,396 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\classtime\\Desktop\\WebApplication55\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\views\\resimlers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:views\\resimlers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\controllers\\resimlerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:controllers\\resimlerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\viewmodels\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:viewmodels\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\views\\resimlers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:views\\resimlers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\models\\resimler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:models\\resimler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\services\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:services\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\constants\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:constants\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\views\\shared\\_homelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:views\\shared\\_homelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\wwwroot\\assets\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:wwwroot\\assets\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\wwwroot\\assets\\js\\bootstrap.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:wwwroot\\assets\\js\\bootstrap.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\wwwroot\\assets\\js\\plugins.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:wwwroot\\assets\\js\\plugins.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|c:\\users\\classtime\\desktop\\webapplication55\\data\\migrations\\20260122132539_inital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFECFD39-5DD4-418C-AD42-AD5EA3544168}|WebApplication55.csproj|solutionrelative:data\\migrations\\20260122132539_inital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\ViewModels\\CreateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CreateVM.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\ViewModels\\CreateVM.cs",
+              "RelativeToolTip": "ViewModels\\CreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T16:00:52.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Services\\FileService.cs",
+              "RelativeDocumentMoniker": "Services\\FileService.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Services\\FileService.cs",
+              "RelativeToolTip": "Services\\FileService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T15:54:10.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T15:35:43.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T13:33:20.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResimlersController.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Controllers\\ResimlersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ResimlersController.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Controllers\\ResimlersController.cs",
+              "RelativeToolTip": "Controllers\\ResimlersController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwB4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T13:23:36.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Resimler.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Models\\Resimler.cs",
+              "RelativeDocumentMoniker": "Models\\Resimler.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Models\\Resimler.cs",
+              "RelativeToolTip": "Models\\Resimler.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T13:21:47.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAGMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T13:33:16.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Resimlers\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Resimlers\\Create.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Resimlers\\Create.cshtml",
+              "RelativeToolTip": "Views\\Resimlers\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T13:37:55.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Resimlers\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Resimlers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Resimlers\\Index.cshtml",
+              "RelativeToolTip": "Views\\Resimlers\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T15:02:08.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Services\\Interfaces\\IFileService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IFileService.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Services\\Interfaces\\IFileService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T15:52:09.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:13:55.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserRoles.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Constants\\UserRoles.cs",
+              "RelativeDocumentMoniker": "Constants\\UserRoles.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Constants\\UserRoles.cs",
+              "RelativeToolTip": "Constants\\UserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T15:40:42.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:25:46.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T14:19:15.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_HomeLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Shared\\_HomeLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_HomeLayout.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Shared\\_HomeLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_HomeLayout.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T13:34:24.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T13:33:49.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:01:51.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "main.js",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\wwwroot\\assets\\js\\main.js",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\js\\main.js",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\wwwroot\\assets\\js\\main.js",
+              "RelativeToolTip": "wwwroot\\assets\\js\\main.js",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-22T13:59:30.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "bootstrap.js",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\wwwroot\\assets\\js\\bootstrap.js",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\js\\bootstrap.js",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\wwwroot\\assets\\js\\bootstrap.js",
+              "RelativeToolTip": "wwwroot\\assets\\js\\bootstrap.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-22T13:59:39.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "plugins.js",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\wwwroot\\assets\\js\\plugins.js",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\js\\plugins.js",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\wwwroot\\assets\\js\\plugins.js",
+              "RelativeToolTip": "wwwroot\\assets\\js\\plugins.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-22T14:00:25.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260122132539_inital.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Data\\Migrations\\20260122132539_inital.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20260122132539_inital.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\Data\\Migrations\\20260122132539_inital.cs",
+              "RelativeToolTip": "Data\\Migrations\\20260122132539_inital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T13:25:39.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\WebApplication55\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\WebApplication55\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-22T13:23:42.943Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
